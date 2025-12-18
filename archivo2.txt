@@ -1,3 +1,7 @@
 hola profe :v
+<<<<<<< HEAD
 modificar
 crear en rama master
+=======
+modificar
+>>>>>>> ramab
